@@ -6,7 +6,7 @@
 <title>Legrand India — Export Operations Overview</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>
-:root{--legrand-navy:#0A1628;--legrand-blue:#003DA5;--legrand-accent:#00AEEF;--legrand-gold:#C9A84C;--surface-dark:#0F1E38;--surface-mid:#162844;--text-primary:#F0F4F8;--text-muted:#8BA4C0;--text-gold:#C9A84C;--border-subtle:rgba(0,174,239,0.15);--success:#2ECC71;--warning:#F39C12;--danger:#E74C3C;--font-display:'Montserrat',sans-serif;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+:root{--legrand-navy:#FFFFFF;--legrand-blue:#000000;--legrand-accent:#CC0000;--legrand-gold:#000000;--surface-dark:#F5F5F5;--surface-mid:#EEEEEE;--text-primary:#000000;--text-muted:#666666;--text-gold:#CC0000;--border-subtle:rgba(0,0,0,0.1);--success:#CC0000;--warning:#CC0000;--danger:#CC0000;--font-display:'Montserrat',sans-serif;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--font-body);background:var(--legrand-navy);color:var(--text-primary);overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:thin;scrollbar-color:var(--legrand-accent) transparent}
@@ -16,15 +16,15 @@ body{font-family:var(--font-body);background:var(--legrand-navy);color:var(--tex
 #progress-bar{position:fixed;top:0;left:0;height:2px;background:var(--legrand-accent);width:0%;z-index:1000;transition:width 0.4s ease}
 #slide-counter{position:fixed;top:20px;right:30px;z-index:900;font-family:var(--font-display);font-size:13px;font-weight:600;color:var(--text-muted);letter-spacing:1px}
 #dot-nav{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;display:flex;flex-direction:column;gap:10px}
-#dot-nav a{display:block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.1);transition:all 0.3s ease;cursor:pointer;text-decoration:none}
-#dot-nav a.active,#dot-nav a:hover{background:var(--legrand-accent);border-color:var(--legrand-accent);box-shadow:0 0 8px rgba(0,174,239,0.4)}
+#dot-nav a{display:block;width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,0.1);border:1px solid rgba(0,0,0,0.15);transition:all 0.3s ease;cursor:pointer;text-decoration:none}
+#dot-nav a.active,#dot-nav a:hover{background:var(--legrand-accent);border-color:var(--legrand-accent);box-shadow:0 0 8px rgba(204,0,0,0.4)}
 .slide{min-height:100vh;scroll-snap-align:start;position:relative;display:flex;align-items:center;justify-content:center;padding:60px 80px;overflow:hidden}
 .slide .content{width:100%;max-width:1200px;position:relative;z-index:2;opacity:0;transform:translateY(40px);transition:opacity 0.7s cubic-bezier(0.22,1,0.36,1),transform 0.7s cubic-bezier(0.22,1,0.36,1)}
 .slide.visible>.content{opacity:1;transform:translateY(0)}
 h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--text-primary);margin-bottom:8px;letter-spacing:-0.5px}
 .slide-subtitle{font-size:14px;color:var(--text-muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:32px;font-weight:500}
 #slide-1{text-align:center;flex-direction:column}
-#slide-1::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(0,174,239,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,174,239,0.03) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:1}
+#slide-1::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(0,0,0,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,0.04) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:1}
 .cover-logo{display:block;width:280px;height:auto;margin:0 auto 24px}
 .cover-underline{width:80px;height:2px;background:var(--legrand-gold);margin:0 auto 40px;position:relative}
 .cover-underline::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:var(--legrand-gold);transform:scaleX(0);transform-origin:left;animation:lineDraw 1.2s 0.3s ease-out forwards}
@@ -32,10 +32,10 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
 .cover-headline{font-family:var(--font-display);font-weight:700;font-size:56px;color:var(--text-primary);margin-bottom:12px;letter-spacing:-1px}
 .cover-subhead{font-size:18px;color:var(--text-muted);letter-spacing:3px;margin-bottom:40px}
 .cover-presenter{font-size:14px;color:var(--text-gold);letter-spacing:1px;margin-bottom:80px}
-.cover-classification{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;font-family:var(--font-display);font-size:11px;font-weight:600;color:var(--warning);letter-spacing:2px;border:1px solid rgba(243,156,18,0.3);padding:4px 12px;border-radius:2px}
+.cover-classification{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;font-family:var(--font-display);font-size:11px;font-weight:600;color:var(--warning);letter-spacing:2px;border:1px solid rgba(204,0,0,0.3);padding:4px 12px;border-radius:2px}
 .kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
 .kpi-card{background:var(--surface-dark);border:1px solid var(--border-subtle);border-radius:8px;padding:24px;position:relative;transition:border-color 0.2s ease}
-.kpi-card:hover{border-color:rgba(0,174,239,0.35)}
+.kpi-card:hover{border-color:rgba(204,0,0,0.35)}
 .kpi-icon{font-size:24px;margin-bottom:12px}
 .kpi-value{font-family:var(--font-display);font-weight:700;font-size:36px;color:var(--text-primary);margin-bottom:4px}
 .kpi-label{font-size:12px;color:var(--text-muted);letter-spacing:0.5px;margin-bottom:8px}
@@ -57,7 +57,7 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
 .category-row{display:flex;align-items:center;margin-bottom:14px;gap:12px}
 .category-row:last-child{margin-bottom:0}
 .category-label{width:160px;font-size:13px;color:var(--text-primary);flex-shrink:0}
-.category-track{flex:1;height:22px;background:rgba(255,255,255,0.05);border-radius:3px;overflow:hidden}
+.category-track{flex:1;height:22px;background:rgba(0,0,0,0.05);border-radius:3px;overflow:hidden}
 .category-fill{height:100%;border-radius:3px;transition:width 1.2s ease-out;width:0%}
 .category-fill.animated{width:var(--pct)}
 .category-value{font-family:var(--font-mono);font-size:13px;color:var(--text-gold);width:40px;text-align:right}
@@ -65,17 +65,17 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
 .world-map svg{width:100%;height:auto;display:block}
 .pulse-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--legrand-accent);transform:translate(-50%,-50%)}
 .pulse-dot.active{animation:pulse 3s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,174,239,0.5)}70%{box-shadow:0 0 0 14px rgba(0,174,239,0)}100%{box-shadow:0 0 0 0 rgba(0,174,239,0)}}
-.pulse-dot--origin{width:14px;height:14px;background:var(--legrand-gold)}
-.pulse-dot--origin.active{animation:pulseGold 3s ease-out infinite}
-@keyframes pulseGold{0%{box-shadow:0 0 0 0 rgba(201,168,76,0.5)}70%{box-shadow:0 0 0 18px rgba(201,168,76,0)}100%{box-shadow:0 0 0 0 rgba(201,168,76,0)}}
-.origin-label{position:absolute;font-size:9px;color:var(--legrand-gold);font-family:var(--font-mono);letter-spacing:0.3px;transform:translate(-50%,0);white-space:nowrap;pointer-events:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(204,0,0,0.5)}70%{box-shadow:0 0 0 14px rgba(204,0,0,0)}100%{box-shadow:0 0 0 0 rgba(204,0,0,0)}}
+.pulse-dot--origin{width:14px;height:14px;background:#000}
+.pulse-dot--origin.active{animation:pulseOrigin 3s ease-out infinite}
+@keyframes pulseOrigin{0%{box-shadow:0 0 0 0 rgba(0,0,0,0.5)}70%{box-shadow:0 0 0 18px rgba(0,0,0,0)}100%{box-shadow:0 0 0 0 rgba(0,0,0,0)}}
+.origin-label{position:absolute;font-size:9px;color:#000;font-family:var(--font-mono);letter-spacing:0.3px;transform:translate(-50%,0);white-space:nowrap;pointer-events:none}
 .data-table{width:100%;border-collapse:collapse;font-size:12px}
 .data-table th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--legrand-gold);font-family:var(--font-display);font-weight:600;font-size:11px;color:var(--text-gold);letter-spacing:1px;text-transform:uppercase}
-.data-table td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,0.05)}
-.data-table tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+.data-table td{padding:9px 12px;border-bottom:1px solid rgba(0,0,0,0.06)}
+.data-table tr:nth-child(even) td{background:rgba(0,0,0,0.02)}
 .data-table td:nth-child(2){font-family:var(--font-mono);color:var(--legrand-accent)}
-.data-table td:nth-child(4){font-family:var(--font-mono);font-size:10px;color:var(--text-muted)}
+.data-table td:nth-child(4){font-family:var(--font-mono);font-size:10px;color:var(--text-primary)}
 #slide-6 .content{padding-top:30px}
 .arch-diagram{display:flex;flex-direction:column;align-items:center;gap:4px;padding:30px 0}
 .arch-node{background:var(--surface-mid);border:1px solid var(--border-subtle);border-radius:6px;padding:18px 30px;text-align:center;font-size:15px;font-weight:500;color:var(--text-primary);min-width:260px;opacity:0;transform:translateY(15px);transition:opacity 0.5s ease,transform 0.5s ease}
@@ -107,7 +107,7 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
 .highlight-value{font-family:var(--font-display);font-weight:700;font-size:20px;color:var(--text-gold)}
 .slide-8-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 .checklist{display:flex;flex-direction:column;gap:0}
-.check-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);opacity:0;transform:translateX(-10px);transition:opacity 0.4s ease,transform 0.4s ease}
+.check-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.04);opacity:0;transform:translateX(-10px);transition:opacity 0.4s ease,transform 0.4s ease}
 .check-item.visible{opacity:1;transform:translateX(0)}
 .check-icon{color:var(--success);font-size:16px;font-weight:700;width:20px;text-align:center}
 .check-text{font-size:13px;color:var(--text-primary)}
@@ -115,17 +115,17 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
 .compliance-card{background:var(--surface-dark);border:1px solid var(--border-subtle);border-radius:6px;padding:16px;text-align:center}
 .compliance-card .cmp-val{font-family:var(--font-display);font-weight:700;font-size:28px;color:var(--legrand-accent);display:block}
 .compliance-card .cmp-lbl{font-size:11px;color:var(--text-muted);margin-top:4px}
-.callout-box{margin-top:20px;padding:16px 20px;background:rgba(0,174,239,0.06);border-left:3px solid var(--legrand-accent);border-radius:4px;font-size:12px;color:var(--text-muted);line-height:1.6}
+.callout-box{margin-top:20px;padding:16px 20px;background:rgba(204,0,0,0.05);border-left:3px solid var(--legrand-accent);border-radius:4px;font-size:12px;color:var(--text-muted);line-height:1.6}
 .slide-9-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.challenge-item{padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.04);opacity:0;transform:translateY(10px);transition:opacity 0.4s ease,transform 0.4s ease}
+.challenge-item{padding:12px 0;border-bottom:1px solid rgba(0,0,0,0.04);opacity:0;transform:translateY(10px);transition:opacity 0.4s ease,transform 0.4s ease}
 .challenge-item.visible{opacity:1;transform:translateY(0)}
-.challenge-num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:rgba(231,76,60,0.15);color:var(--danger);font-family:var(--font-display);font-weight:700;font-size:11px;margin-right:10px;flex-shrink:0}
+.challenge-num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:rgba(204,0,0,0.15);color:var(--danger);font-family:var(--font-display);font-weight:700;font-size:11px;margin-right:10px;flex-shrink:0}
 .challenge-text{font-size:13px;color:var(--text-primary);line-height:1.5}
 .roadmap{display:flex;flex-direction:column;gap:0;position:relative;padding-left:28px}
 .roadmap::before{content:'';position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:var(--legrand-accent);opacity:0.3}
 .roadmap-item{position:relative;padding:12px 0 12px 20px;opacity:0;transform:translateX(-10px);transition:opacity 0.4s ease,transform 0.4s ease}
 .roadmap-item.visible{opacity:1;transform:translateX(0)}
-.roadmap-item::before{content:'';position:absolute;left:-25px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--legrand-accent);border:2px solid var(--legrand-navy)}
+.roadmap-item::before{content:'';position:absolute;left:-25px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--legrand-accent);border:2px solid #fff}
 .roadmap-quarter{font-family:var(--font-display);font-weight:600;font-size:12px;color:var(--legrand-gold);margin-bottom:4px}
 .roadmap-text{font-size:12px;color:var(--text-primary);line-height:1.5}
 #slide-10{text-align:center;flex-direction:column}
@@ -176,8 +176,8 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
   .bar-group{clip-path:inset(0 0 0 0)}
   .donut-segment.animated{stroke-dasharray:var(--arc) 408.41;animation:none}
   .category-fill.animated{width:var(--pct)}
-  .pulse-dot{animation:none;box-shadow:0 0 0 6px rgba(0,174,239,0.3)}
-  .pulse-dot--origin{box-shadow:0 0 0 6px rgba(201,168,76,0.3)}
+  .pulse-dot{animation:none;box-shadow:0 0 0 6px rgba(204,0,0,0.3)}
+  .pulse-dot--origin{box-shadow:0 0 0 6px rgba(0,0,0,0.3)}
 }
 </style>
 </head>
@@ -253,20 +253,20 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
         <p class="chart-title">Monthly Booking Order Volumes</p>
         <div class="bar-chart" aria-label="Bar chart of monthly booking order volumes">
           <svg viewBox="0 0 700 250" role="img" aria-label="Monthly booking orders bar chart">
-            <defs><linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#003DA5"/></linearGradient></defs>
-            <line x1="40" y1="210" x2="680" y2="210" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <defs><linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#CC0000"/><stop offset="100%" stop-color="#000"/></linearGradient></defs>
+            <line x1="40" y1="210" x2="680" y2="210" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
             <!-- Gridlines -->
-            <line x1="40" y1="167.07" x2="680" y2="167.07" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
-            <text x="36" y="170" text-anchor="end" font-size="8" fill="rgba(255,255,255,0.25)" font-family="JetBrains Mono,monospace">500</text>
-            <line x1="40" y1="124.14" x2="680" y2="124.14" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
-            <text x="36" y="127" text-anchor="end" font-size="8" fill="rgba(255,255,255,0.25)" font-family="JetBrains Mono,monospace">1,000</text>
-            <line x1="40" y1="81.21" x2="680" y2="81.21" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
-            <text x="36" y="84" text-anchor="end" font-size="8" fill="rgba(255,255,255,0.25)" font-family="JetBrains Mono,monospace">1,500</text>
-            <line x1="40" y1="38.28" x2="680" y2="38.28" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
-            <text x="36" y="41" text-anchor="end" font-size="8" fill="rgba(255,255,255,0.25)" font-family="JetBrains Mono,monospace">2,000</text>
+            <line x1="40" y1="167.07" x2="680" y2="167.07" stroke="rgba(0,0,0,0.06)" stroke-width="0.5"/>
+            <text x="36" y="170" text-anchor="end" font-size="8" fill="rgba(0,0,0,0.25)" font-family="JetBrains Mono,monospace">500</text>
+            <line x1="40" y1="124.14" x2="680" y2="124.14" stroke="rgba(0,0,0,0.06)" stroke-width="0.5"/>
+            <text x="36" y="127" text-anchor="end" font-size="8" fill="rgba(0,0,0,0.25)" font-family="JetBrains Mono,monospace">1,000</text>
+            <line x1="40" y1="81.21" x2="680" y2="81.21" stroke="rgba(0,0,0,0.06)" stroke-width="0.5"/>
+            <text x="36" y="84" text-anchor="end" font-size="8" fill="rgba(0,0,0,0.25)" font-family="JetBrains Mono,monospace">1,500</text>
+            <line x1="40" y1="38.28" x2="680" y2="38.28" stroke="rgba(0,0,0,0.06)" stroke-width="0.5"/>
+            <text x="36" y="41" text-anchor="end" font-size="8" fill="rgba(0,0,0,0.25)" font-family="JetBrains Mono,monospace">2,000</text>
             <!-- Avg reference line -->
-            <line x1="40" y1="78.38" x2="680" y2="78.38" stroke="#C9A84C" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.5"/>
-            <text x="42" y="75" font-size="8" fill="#C9A84C" font-family="JetBrains Mono,monospace" opacity="0.7">Avg 1,533</text>
+            <line x1="40" y1="78.38" x2="680" y2="78.38" stroke="#000" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.5"/>
+            <text x="42" y="75" font-size="8" fill="#000" font-family="JetBrains Mono,monospace" opacity="0.7">Avg 1,533</text>
             <g class="bar-group">
               <rect x="48" y="96.67" width="28" height="113.33" fill="url(#barGrad)" rx="2"/>
               <rect x="98" y="88.94" width="28" height="121.06" fill="url(#barGrad)" rx="2"/>
@@ -281,12 +281,12 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
               <rect x="548" y="58.74" width="28" height="151.26" fill="url(#barGrad)" rx="2"/>
               <rect x="598" y="40.00" width="28" height="170.00" fill="url(#barGrad)" rx="2"/>
             </g>
-            <g font-size="9" fill="rgba(255,255,255,0.4)" font-family="JetBrains Mono,monospace" text-anchor="middle">
+            <g font-size="9" fill="rgba(0,0,0,0.4)" font-family="JetBrains Mono,monospace" text-anchor="middle">
               <text x="62" y="230">Apr</text><text x="112" y="230">May</text><text x="162" y="230">Jun</text><text x="212" y="230">Jul</text>
               <text x="262" y="230">Aug</text><text x="312" y="230">Sep</text><text x="362" y="230">Oct</text><text x="412" y="230">Nov</text>
               <text x="462" y="230">Dec</text><text x="512" y="230">Jan</text><text x="562" y="230">Feb</text><text x="612" y="230">Mar</text>
             </g>
-            <g font-size="8" fill="rgba(255,255,255,0.3)" font-family="JetBrains Mono,monospace" text-anchor="middle">
+            <g font-size="8" fill="rgba(0,0,0,0.3)" font-family="JetBrains Mono,monospace" text-anchor="middle">
               <text x="62" y="88.67">1,320</text><text x="112" y="80.94">1,410</text><text x="162" y="83.52">1,380</text><text x="212" y="91.24">1,290</text>
               <text x="262" y="77.38">1,450</text><text x="312" y="72.23">1,510</text><text x="362" y="57.64">1,680</text><text x="412" y="65.38">1,590</text>
               <text x="462" y="54.17">1,720</text><text x="512" y="46.44">1,810</text><text x="562" y="50.74">1,760</text><text x="612" y="32.00">1,980</text>
@@ -300,11 +300,11 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
       <div>
         <p class="chart-title">Breakdown by Order Category</p>
         <div class="category-breakdown">
-          <div class="category-row"><span class="category-label">Electrical Wiring Devices</span><div class="category-track"><div class="category-fill" style="background:#00AEEF;--pct:38%" data-pct="38%"></div></div><span class="category-value">38%</span></div>
-          <div class="category-row"><span class="category-label">Energy Management Systems</span><div class="category-track"><div class="category-fill" style="background:#003DA5;--pct:24%" data-pct="24%"></div></div><span class="category-value">24%</span></div>
-          <div class="category-row"><span class="category-label">Industrial Automation</span><div class="category-track"><div class="category-fill" style="background:#C9A84C;--pct:19%" data-pct="19%"></div></div><span class="category-value">19%</span></div>
-          <div class="category-row"><span class="category-label">Data Centre &amp; IT Infra</span><div class="category-track"><div class="category-fill" style="background:#2ECC71;--pct:12%" data-pct="12%"></div></div><span class="category-value">12%</span></div>
-          <div class="category-row"><span class="category-label">Lighting &amp; Controls</span><div class="category-track"><div class="category-fill" style="background:#F39C12;--pct:7%" data-pct="7%"></div></div><span class="category-value">7%</span></div>
+          <div class="category-row"><span class="category-label">Electrical Wiring Devices</span><div class="category-track"><div class="category-fill" style="background:#CC0000;--pct:38%" data-pct="38%"></div></div><span class="category-value">38%</span></div>
+          <div class="category-row"><span class="category-label">Energy Management Systems</span><div class="category-track"><div class="category-fill" style="background:#990000;--pct:24%" data-pct="24%"></div></div><span class="category-value">24%</span></div>
+          <div class="category-row"><span class="category-label">Industrial Automation</span><div class="category-track"><div class="category-fill" style="background:#660000;--pct:19%" data-pct="19%"></div></div><span class="category-value">19%</span></div>
+          <div class="category-row"><span class="category-label">Data Centre &amp; IT Infra</span><div class="category-track"><div class="category-fill" style="background:#000;--pct:12%" data-pct="12%"></div></div><span class="category-value">12%</span></div>
+          <div class="category-row"><span class="category-label">Lighting &amp; Controls</span><div class="category-track"><div class="category-fill" style="background:#333;--pct:7%" data-pct="7%"></div></div><span class="category-value">7%</span></div>
         </div>
       </div>
     </div>
@@ -317,7 +317,7 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
     <div class="world-map-container">
       <div class="world-map" aria-label="World map showing EDI-connected regions with pulsing dots">
                 <svg viewBox="0 0 2000 857" role="img" aria-label="Realistic world map with EDI corridor markers">
-          <g fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round">                        <path d="M1383 261.6l1.5 1.8-2.9 0.8-2.4 1.1-5.9 0.8-5.3 1.3-2.4 2.8 1.9 2.7 1.4 3.2-2 2.7 0.8 2.5-0.9 2.3-5.2-0.2 3.1 4.2-3.1 1.7-1.4 3.8 1.1 3.9-1.8 1.8-2.1-0.6-4 0.9-0.2 1.7-4.1 0-2.3 3.7 0.8 5.4-6.6 2.7-3.9-0.6-0.9 1.4-3.4-0.8-5.3 1-9.6-3.3 3.9-5.8-1.1-4.1-4.3-1.1-1.2-4.1-2.7-5.1 1.6-3.5-2.5-1 0.5-4.7 0.6-8 5.9 2.5 3.9-0.9 0.4-2.9 4-0.9 2.6-2-0.2-5.1 4.2-1.3 0.3-2.2 2.9 1.7 1.6 0.2 3 0 4.3 1.4 1.8 0.7 3.4-2 2.1 1.2 0.9-2.9 3.2 0.1 0.6-0.9-0.2-2.6 1.7-2.2 3.3 1.4-0.1 2 1.7 0.3 0.9 5.4 2.7 2.1 1.5-1.4 2.2-0.6 2.5-2.9 3.8 0.5 5.4 0z"/>
+          <g fill="rgba(0,0,0,0.04)" stroke="rgba(0,0,0,0.15)" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round">                        <path d="M1383 261.6l1.5 1.8-2.9 0.8-2.4 1.1-5.9 0.8-5.3 1.3-2.4 2.8 1.9 2.7 1.4 3.2-2 2.7 0.8 2.5-0.9 2.3-5.2-0.2 3.1 4.2-3.1 1.7-1.4 3.8 1.1 3.9-1.8 1.8-2.1-0.6-4 0.9-0.2 1.7-4.1 0-2.3 3.7 0.8 5.4-6.6 2.7-3.9-0.6-0.9 1.4-3.4-0.8-5.3 1-9.6-3.3 3.9-5.8-1.1-4.1-4.3-1.1-1.2-4.1-2.7-5.1 1.6-3.5-2.5-1 0.5-4.7 0.6-8 5.9 2.5 3.9-0.9 0.4-2.9 4-0.9 2.6-2-0.2-5.1 4.2-1.3 0.3-2.2 2.9 1.7 1.6 0.2 3 0 4.3 1.4 1.8 0.7 3.4-2 2.1 1.2 0.9-2.9 3.2 0.1 0.6-0.9-0.2-2.6 1.7-2.2 3.3 1.4-0.1 2 1.7 0.3 0.9 5.4 2.7 2.1 1.5-1.4 2.2-0.6 2.5-2.9 3.8 0.5 5.4 0z"/>
             <path d="M 1121.2 572 1121.8 574 1121.1 577.1 1122 580.1 1121.1 582.5 1121.5 584.7 1109.8 584.6 1109 605.1 1112.6 610.3 1116.2 614.3 1105.8 616.9 1092.3 616 1088.5 613 1065.8 613.2 1065 613.7 1061.7 610.8 1058.1 610.6 1054.7 611.7 1052 612.9 1051.5 608.9 1052.4 603.2 1054.4 597.3 1054.7 594.6 1056.6 588.8 1058 586.2 1061.3 582 1063.2 579.1 1063.8 574.4 1063.5 570.7 1061.9 568.4 1060.4 564.5 1059.1 560.7 1059.4 559.3 1061.1 556.8 1059.5 550.6 1058.3 546.3 1055.5 542.2 1056.1 541 1058.4 540.1 1060.1 540.2 1062.1 539.5 1078.8 539.6 1080.1 544.3 1081.7 548.2 1083 550.3 1085.1 553.6 1088.9 553.1 1090.7 552.2 1093.8 553.1 1094.7 551.5 1096.2 547.8 1099.7 547.5 1100 546.4 1102.9 546.4 1102.4 548.7 1109.2 548.6 1109.3 552.7 1110.4 555.1 1109.5 559 1109.9 563 1111.7 565.4 1111.3 573 1112.7 572.4 1115.1 572.6 1118.6 571.6 1121.2 572 Z"/>
             <path d="M 1055.3 539 1053.8 534.2 1056.1 531.4 1057.8 530.3 1059.9 532.5 1057.9 533.9 1056.9 535.5 1056.7 538.3 1055.3 539 Z"/>
                         <path d="M1088 228l0.4 1.2 1.4-0.6 1.2 1.7 1.3 0.7 0.6 2.3-0.5 2.2 1 2.7 2.3 1.5 0.1 1.7-1.7 0.9-0.1 2.1-2.2 3.1-0.9-0.4-0.2-1.4-3.1-2.2-0.7-3 0.1-4.4 0.5-1.9-0.9-1-0.5-2.1 1.9-3.1z"/>
@@ -789,7 +789,7 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
             <path d="M 1994.4 606 1994 606.4 1993.2 607.5 1992.9 607.6 1992.2 608 1992 608.6 1991.6 608.8 1991.4 609.1 1991.3 609.3 1991.6 609.4 1992.2 609.1 1992.3 609 1992.6 608.7 1992.8 608.4 1993.4 608.1 1993.7 607.8 1994.3 607.5 1994.3 607.8 1993.8 608.5 1993.6 608.6 1993.7 609.2 1993.4 609.5 1993.1 609.2 1992.7 609.2 1992.2 609.3 1991.8 609.6 1991.1 609.7 1990.1 609.7 1990.6 609.2 1990.2 609 1989.6 609.2 1989.2 609.4 1989.2 609.6 1988.9 609.7 1988.7 609.8 1988.6 610.2 1988.4 610.5 1988.1 610.4 1988.1 610.2 1987.7 610.1 1987.3 610.3 1987.1 610.8 1986.8 611 1986.5 611 1986.5 610.7 1986.5 610.3 1986.3 609.9 1986.4 609.7 1986.3 609.6 1985.7 609.8 1985.7 609.4 1986.1 609.1 1986.2 609.1 1986.1 608.6 1986.4 608.5 1986.9 608.8 1987.5 608.4 1987.7 608.4 1988 608.1 1988.2 608.1 1988.5 607.8 1988.5 607.6 1989.3 607.5 1990.2 607.2 1990.5 607.1 1990.9 607.2 1991.4 607 1991.6 606.6 1991.8 606.6 1992 606.2 1992.4 606.3 1992.5 606.1 1992.7 606.2 1993.7 605.7 1993.8 606 1994 605.9 1994.2 606 1994.5 605.7 1995 605.5 1995.1 605.6 1994.6 606 1994.4 606 Z"/>
           </g>
           <!-- Dashed lines from Mumbai (1390,350) to regions -->
-          <g stroke="#00AEEF" stroke-dasharray="3 4" opacity="0.25" stroke-width="1">
+          <g stroke="#CC0000" stroke-dasharray="3 4" opacity="0.4" stroke-width="1">
             <line x1="1390" y1="350" x2="1300" y2="340"/>
             <line x1="1390" y1="350" x2="1020" y2="200"/>
             <line x1="1390" y1="350" x2="1580" y2="410"/>
@@ -813,13 +813,13 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
     <table class="data-table" aria-label="EDI corridors data table">
       <thead><tr><th>Region</th><th>EDI Orders (FY 25)</th><th>Primary Countries</th><th>Integration Protocol</th><th>Share</th></tr></thead>
       <tbody>
-        <tr><td>GCC &amp; Middle East</td><td>3,840</td><td>UAE, KSA, Qatar, Kuwait</td><td>EDIFACT / ANSI X12</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="24.08" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">30.1%</span></td></tr>
-        <tr><td>Europe</td><td>2,610</td><td>France, Germany, UK, Belgium</td><td>EDIFACT UN/D96A</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="16.38" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">20.5%</span></td></tr>
-        <tr><td>South East Asia</td><td>1,920</td><td>Singapore, Malaysia, Thailand</td><td>EDIFACT / Custom XML</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="12.05" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">15.1%</span></td></tr>
-        <tr><td>Africa</td><td>1,480</td><td>South Africa, Nigeria, Kenya</td><td>ANSI X12 850</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="9.28" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">11.6%</span></td></tr>
-        <tr><td>Americas</td><td>1,240</td><td>USA, Brazil, Canada</td><td>ANSI X12 / JSON API</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="7.78" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">9.7%</span></td></tr>
-        <tr><td>South Asia</td><td>1,180</td><td>Bangladesh, Sri Lanka, Nepal</td><td>Custom XML / SFTP</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="7.40" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">9.3%</span></td></tr>
-        <tr><td>Australia &amp; Pacific</td><td>480</td><td>Australia, NZ</td><td>EDIFACT</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(255,255,255,0.05)"/><rect x="0" y="1" width="3.01" height="8" rx="2" fill="#00AEEF" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">3.8%</span></td></tr>
+        <tr><td>GCC &amp; Middle East</td><td>3,840</td><td>UAE, KSA, Qatar, Kuwait</td><td>EDIFACT / ANSI X12</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="24.08" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">30.1%</span></td></tr>
+        <tr><td>Europe</td><td>2,610</td><td>France, Germany, UK, Belgium</td><td>EDIFACT UN/D96A</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="16.38" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">20.5%</span></td></tr>
+        <tr><td>South East Asia</td><td>1,920</td><td>Singapore, Malaysia, Thailand</td><td>EDIFACT / Custom XML</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="12.05" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">15.1%</span></td></tr>
+        <tr><td>Africa</td><td>1,480</td><td>South Africa, Nigeria, Kenya</td><td>ANSI X12 850</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="9.28" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">11.6%</span></td></tr>
+        <tr><td>Americas</td><td>1,240</td><td>USA, Brazil, Canada</td><td>ANSI X12 / JSON API</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="7.78" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">9.7%</span></td></tr>
+        <tr><td>South Asia</td><td>1,180</td><td>Bangladesh, Sri Lanka, Nepal</td><td>Custom XML / SFTP</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="7.40" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">9.3%</span></td></tr>
+        <tr><td>Australia &amp; Pacific</td><td>480</td><td>Australia, NZ</td><td>EDIFACT</td><td><svg width="80" height="10" viewBox="0 0 80 10"><rect x="0" y="1" width="80" height="8" rx="2" fill="rgba(0,0,0,0.05)"/><rect x="0" y="1" width="3.01" height="8" rx="2" fill="#CC0000" opacity="0.8"/></svg><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-left:4px">3.8%</span></td></tr>
       </tbody>
     </table>
   </div>
@@ -853,24 +853,24 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
         <p class="chart-title">Export Value Share by Region</p>
         <svg viewBox="0 0 240 200" class="donut-svg" role="img" aria-label="Donut chart of export value share by region">
           <g transform="translate(120,100) rotate(-90)">
-            <circle r="65" cx="0" cy="0" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="32"/>
-            <g transform="rotate(0)"><circle r="65" cx="0" cy="0" fill="none" stroke="#00AEEF" stroke-width="32" class="donut-segment" style="--arc:126.61;animation-delay:0s"/></g>
-            <g transform="rotate(111.6)"><circle r="65" cx="0" cy="0" fill="none" stroke="#003DA5" stroke-width="32" class="donut-segment" style="--arc:98.02;animation-delay:0.2s"/></g>
-            <g transform="rotate(198)"><circle r="65" cx="0" cy="0" fill="none" stroke="#C9A84C" stroke-width="32" class="donut-segment" style="--arc:73.51;animation-delay:0.4s"/></g>
-            <g transform="rotate(262.8)"><circle r="65" cx="0" cy="0" fill="none" stroke="#2ECC71" stroke-width="32" class="donut-segment" style="--arc:53.09;animation-delay:0.6s"/></g>
-            <g transform="rotate(309.6)"><circle r="65" cx="0" cy="0" fill="none" stroke="#F39C12" stroke-width="32" class="donut-segment" style="--arc:36.76;animation-delay:0.8s"/></g>
-            <g transform="rotate(342)"><circle r="65" cx="0" cy="0" fill="none" stroke="#E74C3C" stroke-width="32" class="donut-segment" style="--arc:20.42;animation-delay:1.0s"/></g>
+            <circle r="65" cx="0" cy="0" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="32"/>
+            <g transform="rotate(0)"><circle r="65" cx="0" cy="0" fill="none" stroke="#CC0000" stroke-width="32" class="donut-segment" style="--arc:126.61;animation-delay:0s"/></g>
+            <g transform="rotate(111.6)"><circle r="65" cx="0" cy="0" fill="none" stroke="#990000" stroke-width="32" class="donut-segment" style="--arc:98.02;animation-delay:0.2s"/></g>
+            <g transform="rotate(198)"><circle r="65" cx="0" cy="0" fill="none" stroke="#660000" stroke-width="32" class="donut-segment" style="--arc:73.51;animation-delay:0.4s"/></g>
+            <g transform="rotate(262.8)"><circle r="65" cx="0" cy="0" fill="none" stroke="#000" stroke-width="32" class="donut-segment" style="--arc:53.09;animation-delay:0.6s"/></g>
+            <g transform="rotate(309.6)"><circle r="65" cx="0" cy="0" fill="none" stroke="#333" stroke-width="32" class="donut-segment" style="--arc:36.76;animation-delay:0.8s"/></g>
+            <g transform="rotate(342)"><circle r="65" cx="0" cy="0" fill="none" stroke="#666" stroke-width="32" class="donut-segment" style="--arc:20.42;animation-delay:1.0s"/></g>
           </g>
-          <text x="120" y="96" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="700" font-size="28" fill="#F0F4F8">₹847</text>
-          <text x="120" y="114" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" fill="#8BA4C0">Crore</text>
+          <text x="120" y="96" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="700" font-size="28" fill="#000">₹847</text>
+          <text x="120" y="114" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" fill="#666">Crore</text>
         </svg>
         <div class="legend-grid">
-          <div class="legend-item"><span class="legend-dot" style="background:#00AEEF"></span><span class="legend-label">GCC &amp; ME</span><span class="legend-value">31%</span><span class="legend-amount">· ₹262 Cr</span></div>
-          <div class="legend-item"><span class="legend-dot" style="background:#003DA5"></span><span class="legend-label">Europe</span><span class="legend-value">24%</span><span class="legend-amount">· ₹203 Cr</span></div>
-          <div class="legend-item"><span class="legend-dot" style="background:#C9A84C"></span><span class="legend-label">SE Asia</span><span class="legend-value">18%</span><span class="legend-amount">· ₹152 Cr</span></div>
-          <div class="legend-item"><span class="legend-dot" style="background:#2ECC71"></span><span class="legend-label">Africa</span><span class="legend-value">13%</span><span class="legend-amount">· ₹110 Cr</span></div>
-          <div class="legend-item"><span class="legend-dot" style="background:#F39C12"></span><span class="legend-label">Americas</span><span class="legend-value">9%</span><span class="legend-amount">· ₹76 Cr</span></div>
-          <div class="legend-item"><span class="legend-dot" style="background:#E74C3C"></span><span class="legend-label">Others</span><span class="legend-value">5%</span><span class="legend-amount">· ₹42 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#CC0000"></span><span class="legend-label">GCC &amp; ME</span><span class="legend-value">31%</span><span class="legend-amount">· ₹262 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#990000"></span><span class="legend-label">Europe</span><span class="legend-value">24%</span><span class="legend-amount">· ₹203 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#660000"></span><span class="legend-label">SE Asia</span><span class="legend-value">18%</span><span class="legend-amount">· ₹152 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#000"></span><span class="legend-label">Africa</span><span class="legend-value">13%</span><span class="legend-amount">· ₹110 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#333"></span><span class="legend-label">Americas</span><span class="legend-value">9%</span><span class="legend-amount">· ₹76 Cr</span></div>
+          <div class="legend-item"><span class="legend-dot" style="background:#666"></span><span class="legend-label">Others</span><span class="legend-value">5%</span><span class="legend-amount">· ₹42 Cr</span></div>
         </div>
       </div>
       <div>
@@ -879,32 +879,32 @@ h2{font-family:var(--font-display);font-weight:600;font-size:32px;color:var(--te
           <div class="sparkline-row">
             <span class="sparkline-label">GCC &amp; ME</span>
             <svg width="80" height="32" viewBox="0 0 80 32" role="img" aria-label="GCC quarterly growth sparkline">
-              <polyline points="0,26 20,19 40,11 60,3" fill="none" stroke="#00AEEF" stroke-width="1.5"/>
-              <circle cx="60" cy="3" r="2" fill="#00AEEF"/>
+              <polyline points="0,26 20,19 40,11 60,3" fill="none" stroke="#CC0000" stroke-width="1.5"/>
+              <circle cx="60" cy="3" r="2" fill="#CC0000"/>
             </svg>
             <span class="sparkline-label" style="min-width:30px;text-align:right">+33%</span>
           </div>
           <div class="sparkline-row">
             <span class="sparkline-label">Europe</span>
             <svg width="80" height="32" viewBox="0 0 80 32" role="img" aria-label="Europe quarterly growth sparkline">
-              <polyline points="0,26 20,20 40,13 60,12" fill="none" stroke="#003DA5" stroke-width="1.5"/>
-              <circle cx="60" cy="12" r="2" fill="#003DA5"/>
+              <polyline points="0,26 20,20 40,13 60,12" fill="none" stroke="#990000" stroke-width="1.5"/>
+              <circle cx="60" cy="12" r="2" fill="#990000"/>
             </svg>
             <span class="sparkline-label" style="min-width:30px;text-align:right">+22%</span>
           </div>
           <div class="sparkline-row">
             <span class="sparkline-label">SE Asia</span>
             <svg width="80" height="32" viewBox="0 0 80 32" role="img" aria-label="SE Asia quarterly growth sparkline">
-              <polyline points="0,26 20,20 40,13 60,12" fill="none" stroke="#C9A84C" stroke-width="1.5"/>
-              <circle cx="60" cy="12" r="2" fill="#C9A84C"/>
+              <polyline points="0,26 20,20 40,13 60,12" fill="none" stroke="#660000" stroke-width="1.5"/>
+              <circle cx="60" cy="12" r="2" fill="#660000"/>
             </svg>
             <span class="sparkline-label" style="min-width:30px;text-align:right">+25%</span>
           </div>
           <div class="sparkline-row">
             <span class="sparkline-label">Africa</span>
             <svg width="80" height="32" viewBox="0 0 80 32" role="img" aria-label="Africa quarterly growth sparkline">
-              <polyline points="0,28 20,20 40,10 60,8" fill="none" stroke="#2ECC71" stroke-width="1.5"/>
-              <circle cx="60" cy="8" r="2" fill="#2ECC71"/>
+              <polyline points="0,28 20,20 40,10 60,8" fill="none" stroke="#000" stroke-width="1.5"/>
+              <circle cx="60" cy="8" r="2" fill="#000"/>
             </svg>
             <span class="sparkline-label" style="min-width:30px;text-align:right">+48%</span>
           </div>
